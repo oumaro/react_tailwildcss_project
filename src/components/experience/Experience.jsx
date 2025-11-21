@@ -17,9 +17,11 @@ export default function Experience() {
         <div data-aos='fade-left' data-aos-delay='400' className='lg:flex-grow md:w-1/2 lg:pl-8 md:pl-8 flex flex-col md:items-start md:text-left items-center text-center '>
             <h1 className='title-font sm:text-4xl text-3xl mb-4 font-medium text-orange-500 '>Experience</h1>
             <h2 className='title-font font-bold text-white sm:text-2xl '>2023 :</h2>
-            <p className='mb-8 text-white leading-relaxed '>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis voluptate soluta, inventore veritatis quo odio repellat ad atque veniam aspernatur consectetur ipsum quis repellendus necessitatibus, ipsam nulla dolor id laudantium!</p>
+            <p className='mb-8 text-white leading-relaxed '>
+Cell Phone Repair technicien Diagnosed and repaired over 500 mobile devices, specializing in hardware component replacement (screens, batteries, charging ports) and troubleshooting complex software issues.              </p>
             <h2 className='title-font font-bold text-white sm:text-2xl '>2024 :</h2>
-            <p className='mb-8 text-white leading-relaxed '>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis voluptate soluta, inventore veritatis quo odio repellat ad atque veniam aspernatur consectetur ipsum quis repellendus necessitatibus, ipsam nulla dolor id laudantium!</p>
+            <p className='mb-8 text-white leading-relaxed '>
+Highly motivated and recently certified Full-Stack Developer with a foundation in React (Frontend) and Django (Backend/REST APIs). Proven ability to quickly master complex technical systems, demonstrated by rapid self-study in modern web architecture. Bringing 2 years of hands-on diagnostic, problem-solving, and precise execution skills gained as a Cell Phone Repair Technician. Eager to contribute a keen eye for detail and efficient workflow processes to a dynamic development team.              </p>
         </div>
         </div>
     </section>

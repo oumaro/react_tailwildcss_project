@@ -22,18 +22,16 @@ export default function Hero() {
                     <img src={hi} data-aos='fade-up' data-aos-delay='400'
                      className='absolute top-[350px] left-44 md:top-[-30px] md:left-[450px] transform
                     -translate-x-1/2 -translate-y-1/2 w-20 h-20'/>
-                <h1 className='title-font sm:text-4xl text-4xl mb-4 font-bold text-white'>Hi! I'm ADELINE</h1>
-                <p className='mb-8 leading-relaxed'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut error quasi est labore? Laborum hic commodi architecto ex eligendi quasi. Accusantium provident ipsa illum facilis praesentium fuga aliquid, eveniet molestiae.    
-                </p>
-                <div className='flex justify-center'>
-                    <a href={CV} download> 
-                        <button className='inline-flex text-white bg-orange-500 border-0 py-2 px-6 
-                        focus:outline-none hover:bg-orange-600 hover:shadow-[0_0_40px_rgb(255,165,0,0.7)]
-                        rounded-full text-lg'>
-                            Download CV
-                        </button>
-                    </a>
-                </div>
+                <h1 className='title-font sm:text-4xl text-4xl mb-4 font-bold text-white'>Hi! I'm Omar Aouil</h1>
+                <p className='mb-8 leading-relaxed'>
+
+I’m passionate about creating modern, responsive web applications that deliver great user experiences. As a **full-stack developer**, I enjoy working with both the front-end and back-end to bring ideas to life using clean, efficient code.
+
+Alongside coding, I’m skilled in diagnosing and repairing cell phones, which lets me combine my love for technology with hands-on problem solving.
+
+I’m always eager to learn new tools, take on challenges, and grow as a developer while helping others through technology.                </p>
+              
+             
                 </div>
                 <div className='lg:max-w-lg lg:w-full md:w-1/2 w-5/6'>
                    <img src={img} alt="hero" className='object-cover object-center rounded-full w-80 h-80' />
